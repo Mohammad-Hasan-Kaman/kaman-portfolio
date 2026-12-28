@@ -13,15 +13,15 @@ from portfolio.models import (Article, CvLanguage, Education, Experience, Profil
                               Project, Service, Skill, Testimonial)
 
 # ---------------------------------------------------------------- projects
-# Source of truth: the 12 public project repositories. The profile repository
+# Source of truth: the 13 public project repositories shown live at mhkaman.com. The profile repository
 # is not a project and is deliberately excluded.
 PROJECTS = [
     {
         'title_en': 'Kaman AI Translator', 'slug': 'kaman-ai-translator', 'category': 'ai', 'icon': '📚',
         'title_fa': 'مترجم هوش مصنوعی کمن', 'title_ar': 'مترجم كمن الذكي',
-        'description_en': 'A PyQt6 desktop studio that translates whole PDF and EPUB books into fluent academic Persian — and back into English — one page at a time or an entire book unattended. Per-book structure templates keep terminology consistent, a QC review loop catches meaning drift, and API keys are encrypted with Windows DPAPI. 422 offline tests, Windows release v3.3.0.',
-        'description_fa': 'یک استودیوی دسکتاپ با PyQt6 که کل کتاب‌های PDF و EPUB را به فارسی آکادمیک روان — و برعکس به انگلیسی — ترجمه می‌کند؛ صفحه‌به‌صفحه یا یک کتاب کامل به‌صورت خودکار. تمپلیت ساختار اختصاصی هر کتاب اصطلاحات را یکدست نگه می‌دارد، حلقهٔ بازبینی QC انحراف معنایی را می‌گیرد و کلید API با Windows DPAPI رمزنگاری می‌شود. ۴۲۲ تست آفلاین، نسخهٔ ویندوز v3.3.0.',
-        'description_ar': 'استوديو سطح مكتب بـ PyQt6 يترجم كتب PDF وEPUB كاملة إلى الفارسية الأكاديمية السليمة — وإلى الإنجليزية — صفحةً صفحة أو كتاباً كاملاً دون إشراف. قوالب بنية خاصة لكل كتاب تحافظ على اتساق المصطلحات، وحلقة مراجعة QC تكشف الانحراف المعنى، ومفاتيح API مشفّرة بـ Windows DPAPI. 422 اختباراً دون اتصال، وإصدار v3.3.0 لويندوز.',
+        'description_en': 'A PyQt6 desktop studio that translates whole PDF and EPUB books in twelve directions across Persian, English, Arabic and French — one page at a time or an entire book unattended. Per-book structure templates keep terminology consistent, a QC review loop catches meaning drift, and API keys are encrypted with Windows DPAPI. Windows release v3.6.18.',
+        'description_fa': 'یک استودیوی دسکتاپ با PyQt6 که کل کتاب‌های PDF و EPUB را به فارسی آکادمیک روان — و برعکس به انگلیسی — ترجمه می‌کند؛ صفحه‌به‌صفحه یا یک کتاب کامل به‌صورت خودکار. تمپلیت ساختار اختصاصی هر کتاب اصطلاحات را یکدست نگه می‌دارد، حلقهٔ بازبینی QC انحراف معنایی را می‌گیرد و کلید API با Windows DPAPI رمزنگاری می‌شود. نسخهٔ ویندوز v3.6.18.',
+        'description_ar': 'استوديو سطح مكتب بـ PyQt6 يترجم كتب PDF وEPUB كاملة إلى الفارسية الأكاديمية السليمة — وإلى الإنجليزية — صفحةً صفحة أو كتاباً كاملاً دون إشراف. قوالب بنية خاصة لكل كتاب تحافظ على اتساق المصطلحات، وحلقة مراجعة QC تكشف الانحراف المعنى، ومفاتيح API مشفّرة بـ Windows DPAPI. إصدار v3.6.18 لويندوز.',
         'tech_stack': 'Python, PyQt6, Gemini / OpenAI-compatible APIs, SSE, DPAPI, PDF, EPUB',
         'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator',
         'featured': True, 'order': 1,
@@ -51,8 +51,8 @@ PROJECTS = [
         'title_en': 'AI Counseling Bot', 'slug': 'ai-counseling-bot', 'category': 'ai', 'icon': '💬',
         'title_fa': 'ربات مشاورهٔ هوشمند', 'title_ar': 'بوت مشورة ذكي',
         'description_en': 'The same clinical intake intelligence as a Telegram bot: a 12-state guided conversation, the GHQ-28 wellbeing screen, and a SpiralMatchEngine that re-weights itself from panel feedback. Admins run statistics, Excel import/export, broadcasts and engine training from inside the chat. No external API, no cloud LLM. Release v1.1.0.',
-        'description_fa': 'همان هوش پذیرش بالینی، این بار به‌شکل ربات پیام‌رسان بله: یک گفتگوی هدایت‌شده با ۱۲ وضعیت، تست GHQ-28 و موتور SpiralMatchEngine که از بازخورد پنل خودش را بازتنظیم می‌کند. مدیران آمار، ورود/خروج اکسل، پیام همگانی و آموزش موتور را از داخل گفتگو انجام می‌دهند. بدون API خارجی، بدون LLM ابری. نسخهٔ v1.0.0.',
-        'description_ar': 'نفس ذكاء الاستقبال السريري، لكن كبوت مراسلة على Bale: محادثة موجّهة باثنتي عشرة حالة، وفحص GHQ-28، ومحرك SpiralMatchEngine يعيد ضبط نفسه من تغذية راجعة اللوحة. يدير المشرفون الإحصاءات واستيراد/تصدير Excel والبثّ وتدريب المحرك من داخل المحادثة. دون API خارجي ولا نموذج سحابي. إصدار v1.0.0.',
+        'description_fa': 'همان هوش پذیرش بالینی، این بار به‌شکل ربات پیام‌رسان بله: یک گفتگوی هدایت‌شده با ۱۲ وضعیت، تست GHQ-28 و موتور SpiralMatchEngine که از بازخورد پنل خودش را بازتنظیم می‌کند. مدیران آمار، ورود/خروج اکسل، پیام همگانی و آموزش موتور را از داخل گفتگو انجام می‌دهند. بدون API خارجی، بدون LLM ابری. نسخهٔ v1.1.0.',
+        'description_ar': 'نفس ذكاء الاستقبال السريري، لكن كبوت مراسلة على Bale: محادثة موجّهة باثنتي عشرة حالة، وفحص GHQ-28، ومحرك SpiralMatchEngine يعيد ضبط نفسه من تغذية راجعة اللوحة. يدير المشرفون الإحصاءات واستيراد/تصدير Excel والبثّ وتدريب المحرك من داخل المحادثة. دون API خارجي ولا نموذج سحابي. إصدار v1.1.0.',
         'tech_stack': 'Python, Bale Messenger API, GHQ-28 screening, matching engine, SQLite',
         'live_url': 'https://kahaai.ir',
         'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot',
@@ -77,7 +77,7 @@ PROJECTS = [
         'description_ar': 'مرسال مشفّر فوري مبني بالكامل من الصفر: مقابس TCP الخام، تشفير حركة المرور بـ Fernet (AES)، مصادقة bcrypt، تحديد المعدل، وتخزين SQLite، بواجهة CustomTkinter. يُنشر كملفَّذي عميل وخادم.',
         'tech_stack': 'Python, TCP Sockets, Fernet/AES, bcrypt, SQLite, CustomTkinter',
         'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/kaman-messenger',
-        'featured': True, 'order': 6,
+        'featured': False, 'order': 6,
     },
     {
         'title_en': 'Dr-Kaman Site', 'slug': 'dr-kaman-site', 'category': 'web', 'icon': '🌐',
@@ -121,14 +121,14 @@ PROJECTS = [
         'featured': False, 'order': 10,
     },
     {
-        'title_en': 'YouTube Downloader', 'slug': 'youtube-downloader', 'category': 'desktop', 'icon': '⬇️',
-        'title_fa': 'دانلودر یوتیوب', 'title_ar': 'محمّل يوتيوب',
-        'description_en': 'A Windows YouTube downloader built on yt-dlp with a Persian dark-mode GUI, three live progress bars, video and audio format selection, and browser-cookie support for age-restricted or private links.',
-        'description_fa': 'یک دانلودر یوتیوب ویندوزی بر پایهٔ yt-dlp با رابط گرافیکی تیره و فارسی، سه نوار پیشرفت زنده، انتخاب قالب ویدیو و صدا و پشتیبانی از کوکی مرورگر برای لینک‌های محدودشده یا خصوصی.',
-        'description_ar': 'محمّل يوتيوب لويندوز مبني على yt-dlp بواجهة داكنة فارسية، وثلاثة أشرطة تقدّم حيّة، واختيار صيغة الفيديو والصوت، ودعم ملفات تعريف الارتباط للمتصفح للروابط المقيّدة أو الخاصة.',
-        'tech_stack': 'Python, CustomTkinter, yt-dlp, RTL UI',
-        'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/youtube-downloader',
-        'featured': False, 'order': 11,
+        'title_en': 'Kamand', 'slug': 'kamand', 'category': 'desktop', 'icon': '🪢',
+        'title_fa': 'کمند', 'title_ar': 'كمند',
+        'description_en': 'An open-source Windows media downloader — Cast Your Lasso. Claim Your Media. Dedicated in-app sections for 21 popular platforms and reach to more than 1,700 sites, with a download queue, pause and resume, simultaneous downloads, multi-connection direct downloads, history, and quality, audio-only and video-only choices. It is a media downloader, not a VPN, and no separate VPN is needed for its own downloads. GPL-3.0, Windows release v6.2.36.',
+        'description_fa': 'یک دانلودر رسانهٔ متن‌باز برای ویندوز — کمندت را بینداز، رسانه‌ات را بگیر. بخش اختصاصی ۲۱ پلتفرم محبوب و دسترسی به بیش از ۱۷۰۰ سایت، با صف دانلود، توقف و ادامه، دانلود هم‌زمان، دانلود مستقیم چنداتصاله، تاریخچه و انتخاب کیفیت، فقط صدا یا فقط ویدیو. دانلودر رسانه است، نه VPN، و برای دانلودهای خودش VPN جدا لازم ندارد. GPL-3.0، نسخهٔ ویندوز v6.2.36.',
+        'description_ar': 'منزّل وسائط مفتوح المصدر لويندوز — ألقِ حبلك واستعد وسائطك. أقسام مخصّصة لـ21 منصة شهيرة ووصول إلى أكثر من 1700 موقع، مع قائمة تنزيل وإيقاف واستئناف وتنزيلات متزامنة وتنزيل مباشر متعدد الاتصالات وسجل وخيارات الجودة والصوت فقط والفيديو فقط. إنه منزّل وسائط لا VPN، ولا يحتاج VPN منفصلاً لتنزيلاته. GPL-3.0، إصدار v6.2.36 لويندوز.',
+        'tech_stack': 'Electron, Node.js, yt-dlp, aria2, FFmpeg, GPL-3.0',
+        'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/kamand',
+        'featured': True, 'order': 11,
     },
     {
         'title_en': 'Kaman Web Browser', 'slug': 'kaman-web-browser', 'category': 'desktop', 'icon': '🧭',
@@ -139,6 +139,16 @@ PROJECTS = [
         'tech_stack': 'C#, .NET, WebView2, Chromium',
         'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser',
         'featured': False, 'order': 12,
+    },
+    {
+        'title_en': 'Wave Rider', 'slug': 'wave-rider', 'category': 'web', 'icon': '🌊',
+        'title_fa': 'موج‌سوار', 'title_ar': 'راكب الموج',
+        'description_en': 'A one-button browser arcade game built for the ArvanCloud Game On Edge contest: hold to rise, release to fall, dodge crystal pillars and auto-fire at waves of enemies. Release v1.0.0.',
+        'description_fa': 'یک بازی آرکید مرورگری تک‌دکمه‌ای که برای مسابقهٔ Game On Edge آروان‌کلاد ساخته شد: نگه دارید تا بالا بروید، رها کنید تا پایین بیایید، از ستون‌های بلوری رد شوید و به موج‌های دشمن شلیک خودکار کنید. نسخهٔ v1.0.0.',
+        'description_ar': 'لعبة أركيد متصفح بزر واحد بُنيت لمسابقة Game On Edge من ArvanCloud: اضغط للصعود وحرّر للهبوط وتفادَ الأعمدة البلورية وأطلق النار تلقائياً على موجات الأعداء. إصدار v1.0.0.',
+        'tech_stack': 'JavaScript, HTML5 Canvas, ArvanCloud Edge',
+        'repo_url': 'https://github.com/Mohammad-Hasan-Kaman/wave-rider',
+        'featured': False, 'order': 13,
     },
 ]
 

@@ -14,6 +14,27 @@
 [![Release](https://img.shields.io/github/v/release/Mohammad-Hasan-Kaman/kaman-portfolio?color=blue)](https://github.com/Mohammad-Hasan-Kaman/kaman-portfolio/releases)
 [![Live](https://img.shields.io/badge/Live-mhkaman.com-2ecc71.svg)](https://mhkaman.com)
 
+
+## 🎯 Flagship projects shown on the site
+
+The live site presents **13 public project case studies**. The two flagship
+desktop releases are:
+
+- **[Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) v6.2.36** — an
+  open-source Windows media downloader (not a VPN; no separate VPN needed for
+  its own downloads) with dedicated sections for 21 popular platforms and
+  reach to more than 1,700 sites.
+  [Video tutorial on YouTube](https://youtu.be/ewXRPnT6Hh8) ·
+  [Case study](https://mhkaman.com/en/projects/kamand/)
+- **[Kaman AI Translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator)
+  v3.6.18** — a trilingual desktop app that translates whole PDF and EPUB
+  books in twelve directions across Persian, English, Arabic and French; no
+  separate VPN needed.
+  [Video tutorial on YouTube](https://youtu.be/7-6mN4oFBtQ) ·
+  [Case study](https://mhkaman.com/en/projects/kaman-ai-translator/)
+
+![Kaman Portfolio home page](media/projects/kaman-portfolio.png)
+
 ---
 
 ## 🚀 Purpose & Audience
@@ -36,7 +57,7 @@
 - 🎨 **Clean, content-first UI:** solid surfaces with a single accent color (no gradients or glass effects), bento project grid, typing effect, scroll-reveal, animated counters, tier-based skill labels (**no fake percentages** — `Skill.tier_label()` returns honest tier text).
 - 🌙 **Dark & light themes:** animated toggle, persisted in localStorage, applied before first paint.
 - ✉️ **AJAX contact form** (`contact_submit`): stored in DB, shown in admin, optional email notifications.
-- 🔍 **SEO built in:** Django sitemap (static/projects/articles × 3 languages), `static/robots.txt`, `static/llms.txt` + `llms-full.txt`.
+- 🔍 **SEO built in:** Django sitemap (static/projects/articles/CV × 3 languages, with `hreflang` alternates, `x-default` and real `lastmod` from `updated_at`), `static/robots.txt`, `static/llms.txt` + `llms-full.txt`.
 - ⚙️ **Separate production settings** (`kaman_portfolio/settings_prod.py`): fully env-driven via `.env.example`, fails fast on missing/weak `DJANGO_SECRET_KEY`, HSTS + secure cookies, distinct cookie names (coexists with a second Django site on the same host).
 
 ---
@@ -64,7 +85,7 @@ pip install -r requirements.txt
 
 # Database + demo content
 python manage.py migrate
-python manage.py seed_data        # profile, 12 projects, skills, services, testimonials
+python manage.py seed_data        # profile, 13 projects, skills, services, testimonials
 python manage.py seed_site_text   # UI strings + marquee tags (idempotent)
 
 # Your own admin account
@@ -114,7 +135,7 @@ DJANGO_SETTINGS_MODULE=kaman_portfolio.settings_prod gunicorn kaman_portfolio.ws
 
 ## 📝 Demo content
 
-`seed_data` preloads a realistic portfolio in all three languages — 12 projects across 4 categories (`ai`, `web`, `security`, `desktop`), tiered skills, services and testimonials. `seed_site_text` fills admin-editable UI strings and hero marquee tags without overwriting anything you already customized. Run them again anytime; both skip existing data.
+`seed_data` preloads a realistic portfolio in all three languages — 13 projects across 4 categories (`ai`, `web`, `security`, `desktop`), tiered skills, services and testimonials. `seed_site_text` fills admin-editable UI strings and hero marquee tags without overwriting anything you already customized. Run them again anytime; both skip existing data.
 
 ---
 
@@ -148,7 +169,7 @@ kaman-portfolio/
 │       ├── seed_data.py       # demo profile/projects/skills/services
 │       └── seed_site_text.py  # UI strings + marquee tags
 ├── templates/              # base.html, 404.html, portfolio/*, admin analytics dashboard
-├── static/                 # css, js, fonts (Vazirmatn), logo, robots.txt, llms.txt
+├── static/                 # css, js, fonts (Vazirmatn), logo, robots.txt, llms.txt, llms-full.txt
 ├── cv_data.py              # THE cv content source (EN/FA/AR)
 ├── generate_cv.py          # renders media/cv/*.pdf via the site's own engine
 ├── generate_llms.py        # regenerates static/llms-full.txt from the database
@@ -174,4 +195,4 @@ If you find this project useful, please give it a **⭐ star**!
 
 ---
 
-*Maintained by Mohammad Hasan Kaman · Live at [mhkaman.com](https://mhkaman.com) · Last updated: November 2026*
+*Maintained by Mohammad Hasan Kaman · Live at [mhkaman.com](https://mhkaman.com) · Last updated: 28 December 2026*

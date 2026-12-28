@@ -20,7 +20,7 @@ from portfolio.models import (
     Skill,
 )
 
-# The twelve public project repositories, in display order.
+# The thirteen public project repositories, in display order.
 EXPECTED_PROJECTS = [
     'kaman-ai-translator',
     'agent-stream-doctor',
@@ -32,8 +32,9 @@ EXPECTED_PROJECTS = [
     'planikaa-portal',
     'kaman-ai-chat',
     'quran-group-bot',
-    'youtube-downloader',
+    'kamand',
     'kaman-web-browser',
+    'wave-rider',
 ]
 
 # Claims that were never backed by the real projects and must not come back.
@@ -61,7 +62,7 @@ class SeededTestCase(TestCase):
 
 
 class ProjectListTests(SeededTestCase):
-    def test_exactly_twelve_projects(self):
+    def test_exactly_thirteen_projects(self):
         self.assertEqual(Project.objects.count(), len(EXPECTED_PROJECTS))
 
     def test_slugs_and_order_match_the_public_repositories(self):
