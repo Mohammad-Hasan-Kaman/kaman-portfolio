@@ -1,4 +1,4 @@
-from django.http import HttpResponse, JsonResponse
+from django.http import HttpResponse, HttpResponsePermanentRedirect, JsonResponse
 from django.shortcuts import get_object_or_404, render
 
 from .models import (Article, ContactMessage, CvLanguage, Education, Experience,
@@ -104,9 +104,9 @@ def cv_page(request):
 
 def cv_download(request):
     """Generate and serve a CV PDF in the requested language."""
-    lang = request.GET.get('lang', request.LANGUAGE_CODE)
-    if lang not in STRINGS:
-        lang = 'en'
+    lang = request.LANGUAGE_CODE if request.LANGUAGE_CODE in STRINGS else 'en'
+    if request.GET.get('lang') not in (None, lang):
+        return HttpResponsePermanentRedirect(request.path)
     from .cv_pdf import _CvPdf
     profile = get_profile()
     pdf = _CvPdf(lang=lang)
@@ -114,6 +114,8 @@ def cv_download(request):
     filename = f"Mohammad_Hasan_Kaman_CV_{lang.upper()}.pdf"
     resp = HttpResponse(content, content_type='application/pdf')
     resp['Content-Disposition'] = f'attachment; filename="{filename}"'
+    resp['X-Robots-Tag'] = 'noindex, nofollow'
+    resp['Link'] = f'<https://mhkaman.com/{lang}/cv/>; rel="canonical"'
     try:
         from . import analytics
         if not analytics.is_bot(request):

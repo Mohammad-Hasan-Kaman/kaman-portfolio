@@ -12,13 +12,13 @@
   <meta property="og:title" content="{% block og_title %}{% tf profile 'name' %} — {% tf profile 'role' %}{% endblock %}">
   <meta property="og:description" content="{% block og_desc %}{% tf profile 'tagline' %}{% endblock %}">
   <meta property="og:url" content="https://{{ SITE_DOMAIN }}{{ request.path }}">
-  <meta property="og:image" content="https://mhkaman.com/static/img/og-image.png">
+  <meta property="og:image" content="{% block og_image %}https://mhkaman.com/static/img/og-image.png{% endblock %}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{% block tw_title %}{% tf profile 'name' %} — {% tf profile 'role' %}{% endblock %}">
   <meta name="twitter:description" content="{% block tw_desc %}{% tf profile 'tagline' %}{% endblock %}">
-  <meta name="twitter:image" content="https://mhkaman.com/static/img/og-image.png">
+  <meta name="twitter:image" content="{% block tw_image %}https://mhkaman.com/static/img/og-image.png{% endblock %}">
   <meta name="author" content="Mohammad Hasan Kaman">
   <link rel="canonical" href="https://{{ SITE_DOMAIN }}{{ request.path }}">
 
@@ -36,7 +36,7 @@
     "name": "Mohammad Hasan Kaman",
     "alternateName": "محمد حسن کمن",
     "url": "https://mhkaman.com/",
-    "image": "https://mhkaman.com/media/profile/profile.jpg",
+    "image": "https://mhkaman.com/media/profile/red-avatar.jpg",
     "jobTitle": "Full-Stack Developer",
     "description": "Self-taught full-stack developer focused on AI applications, developer tooling and secure systems.",
     "sameAs": [
@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=20261121">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=20261217">
   <script>
     (function () {
       const theme = localStorage.getItem('theme') || 'dark';

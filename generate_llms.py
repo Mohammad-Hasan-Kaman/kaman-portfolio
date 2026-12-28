@@ -54,8 +54,8 @@ def build() -> str:
     add(p.tagline_en)
     add("")
     add(f"{p.years_experience}+ Years Building Software · "
-        f"{p.projects_completed} Projects Delivered · "
-        f"{Project.objects.exclude(repo_url='').count()} Open-Source Repos")
+        f"{p.projects_completed} Open-Source Projects · "
+        f"{Project.objects.exclude(repo_url='').count() + 1} Public GitHub Repos")
     add("")
     add("## Tech tag marquee")
     add("")

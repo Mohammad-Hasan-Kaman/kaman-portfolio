@@ -17,6 +17,7 @@
       <h1 class="section-title">{{ t.articles.title }}</h1>
       <p class="section-sub">{{ t.articles.subtitle }}</p>
     </div>
+    <a href="{% url 'portfolio:project_detail' 'kamand' %}" class="next-project glass reveal" style="margin-bottom:2rem"><div><span class="project-cat">{% if LANG == 'fa' %}پروژه شاخص{% elif LANG == 'ar' %}مشروع مميز{% else %}Featured project{% endif %}</span><h2>Kamand — {% if LANG == 'fa' %}دانلودر رسانه ویندوز، بدون VPN جدا{% elif LANG == 'ar' %}منزّل وسائط ويندوز، دون VPN منفصل{% else %}Windows media downloader, no separate VPN{% endif %}</h2></div><span class="next-arrow">→</span></a>
     <div class="articles-grid">
       {% for article in articles %}
       <article class="article-card glass reveal" style="--d: {{ forloop.counter0 }}00ms">

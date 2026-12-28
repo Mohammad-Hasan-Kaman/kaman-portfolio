@@ -10,11 +10,11 @@
 Mohammad Hasan Kaman — Full-Stack Developer
 📍 Based in Germany (Remote) · 📧 mohammadhasankaman@gmail.com
 
-I'm a freelance full-stack developer focused on AI applications, developer tooling and secure systems. I build end-to-end software in Python and C# — from AI-driven clinical screening pipelines and encrypted desktop messengers to diagnostics for LLM streaming APIs and production Django platforms serving real users. I care about shipping reliable, well-engineered products that solve real problems.
+I'm a freelance full-stack developer focused on AI applications, desktop tools and secure systems. My flagship releases are Kamand 6.2.36, an open-source Windows media downloader for 21 popular platforms and more than 1,700 sites, and Kaman AI Translator 3.6.18, a trilingual desktop app that translates whole PDF and EPUB books in twelve directions. I also build production Django platforms serving real users, and I care about shipping reliable products that solve real problems.
 
-I build end-to-end software — from AI clinical screening pipelines and encrypted messengers to production Django platforms and AI-powered developer tools.
+I build end-to-end software — including Kamand, a Windows media downloader, and Kaman AI Translator, a trilingual book translator, alongside production Django platforms and AI-powered tools.
 
-4+ Years Building Software · 12 Projects Delivered · 12 Open-Source Repos
+4+ Years Building Software · 13 Open-Source Projects · 14 Public GitHub Repos
 
 ## Tech tag marquee
 
@@ -50,10 +50,18 @@ Python, Django, C#, .NET, JavaScript, REST APIs, PyQt6, CustomTkinter, WinForms,
 ## Featured projects
 
 📚 Kaman AI Translator
-A PyQt6 desktop studio that translates whole PDF and EPUB books into fluent academic Persian — and back into English — one page at a time or an entire book unattended. Per-book structure templates keep terminology consistent, a QC review loop catches meaning drift, and API keys are encrypted with Windows DPAPI. 365 offline tests, Windows release v3.2.3.
+A trilingual (Persian, English, Arabic) PyQt6 desktop studio that translates whole PDF and EPUB books page by page or an entire book unattended, in twelve directions across Persian, English, Arabic and French. Per-book structure templates keep terminology consistent, a QC review loop catches meaning drift, and API keys are encrypted with Windows DPAPI. No separate VPN is needed — its internal secure connection serves only the app's own provider requests and stays off when the provider is directly reachable. Windows release v3.6.18. System requirements: 64-bit Windows 10 or 11, a dual-core processor (Core i3 4th generation or equivalent), 2 GB RAM minimum (4 GB recommended), about 500 MB free disk space (installer about 165 MB), and an internet connection for provider requests — translation runs on the provider's servers, so the app itself is light.
 Python, PyQt6, Gemini / OpenAI-compatible APIs, SSE, DPAPI, PDF, EPUB
 Case study: https://mhkaman.com/en/projects/kaman-ai-translator/
 Source code: https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator
+Live: https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18
+
+🎯 Kamand
+An open-source Windows media downloader — Cast Your Lasso. Claim Your Media. Dedicated in-app sections for 21 popular platforms and reach to more than 1,700 sites, with a download queue, pause and resume, simultaneous downloads managed automatically by default, or a fixed number from 1 to 6 in Settings, multi-connection direct downloads, history, and quality, audio-only and video-only choices. It bypasses sanctions and filtering by itself for its own downloads, so no separate VPN is needed; it is a media downloader, not a VPN. You can also scan a web page and pick its media files before downloading. GPL-3.0, Windows release v6.2.36. System requirements: Windows 10/11 64-bit, a dual-core 2 GHz or faster processor, 4 GB RAM minimum (8 GB recommended), about 1 GB of free disk space for installation (the installer is about 210 MB) plus space for downloads, and an internet connection. Kamand is a media downloader, not a VPN, and no separate VPN is needed.
+Electron, Node.js, yt-dlp, aria2, FFmpeg, GPL-3.0
+Case study: https://mhkaman.com/en/projects/kamand/
+Source code: https://github.com/Mohammad-Hasan-Kaman/kamand
+Live: https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36
 
 🩺 Agent Stream Doctor
 A zero-dependency Python CLI that reads raw SSE chat-completion captures and explains exactly why an LLM stream returned nothing — reasoning-only responses, missing finish_reason, malformed SSE framing, truncated tool calls. Twelve named checks, an explainable report, JSON output for CI, usable as a library. Release v0.2.2.
@@ -62,15 +70,15 @@ Case study: https://mhkaman.com/en/projects/agent-stream-doctor/
 Source code: https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor
 
 🧠 AI Counseling Widget
-An AI intake system for counselling centres, shipped as a Persian RTL chat widget. The assistant talks to every visitor, runs the GHQ-28 wellbeing screening, extracts clinical concepts from free text and matches the person to the right consultant. Multi-tenant API keys and admin panel, embedded with a single script tag — no hosted LLM, no per-message cost. Live at kahaai.ir.
+A multi-tenant AI intake system for counselling centres, shipped as a Persian RTL chat widget (v2.1.0). The assistant talks to every visitor, runs the GHQ-28 wellbeing screening, extracts clinical concepts from free text and matches the person to the right consultant. Subscription plans with usage quotas, a separate admin panel per centre and optional per-plan LLM assistance, embedded with a single script tag. Live at kahaai.ir.
 FastAPI, SQLite, GHQ-28 screening, concept extraction, matching engine, RTL UI
 Case study: https://mhkaman.com/en/projects/ai-counseling-widget/
 Source code: https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget
 Live: https://kahaai.ir
 
 💬 AI Counseling Bot
-The same clinical intake intelligence as a Bale messenger bot: a 12-state guided conversation, the GHQ-28 wellbeing screen, and a SpiralMatchEngine that re-weights itself from panel feedback. Admins run statistics, Excel import/export, broadcasts and engine training from inside the chat. No external API, no cloud LLM. Release v1.0.0.
-Python, Bale Messenger API, GHQ-28 screening, matching engine, SQLite
+The same clinical intake intelligence as a Telegram bot: a 12-state guided conversation, the GHQ-28 wellbeing screen, and a SpiralMatchEngine that re-weights itself from panel feedback. Admins run statistics, Excel import/export, broadcasts and engine training from inside the chat. No external API, no cloud LLM. Release v1.1.0.
+Python, Telegram Bot API, GHQ-28 screening, matching engine, SQLite
 Case study: https://mhkaman.com/en/projects/ai-counseling-bot/
 Source code: https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot
 Live: https://kahaai.ir
@@ -115,11 +123,12 @@ Bale Messenger, Cloudflare Workers, KV, JavaScript, Cron
 Case study: https://mhkaman.com/en/projects/quran-group-bot/
 Source code: https://github.com/Mohammad-Hasan-Kaman/quran-group-bot
 
-⬇️ YouTube Downloader
-A Windows YouTube downloader built on yt-dlp with a Persian dark-mode GUI, three live progress bars, video and audio format selection, and browser-cookie support for age-restricted or private links.
-Python, CustomTkinter, yt-dlp, RTL UI
-Case study: https://mhkaman.com/en/projects/youtube-downloader/
-Source code: https://github.com/Mohammad-Hasan-Kaman/youtube-downloader
+🌊 Wave Rider
+A one-button browser arcade game built for the ArvanCloud Game On Edge contest: hold to rise, release to fall, dodge crystal pillars, auto-fire at waves of monsters and spend their gems on a 6x6 Power Garden of blocks. Twelve stages with bosses guarding stages 4, 8 and 12. Release v1.0.0.
+JavaScript, HTML5 Canvas, ArvanCloud Edge
+Case study: https://mhkaman.com/en/projects/wave-rider/
+Source code: https://github.com/Mohammad-Hasan-Kaman/wave-rider
+Live: https://wave-rider.mohammadhasankaman-xwoyo.arvanedge.ir/
 
 🧭 Kaman Web Browser
 A lightweight multi-tab Windows browser on Microsoft Edge WebView2 (Chromium) with smart routing that decides whether what you typed is a URL or a search query, plus bookmarks and session handling.
@@ -129,13 +138,21 @@ Source code: https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser
 
 ## Articles
 
+ Kamand: a Windows media downloader that needs no separate VPN
+Cast Your Lasso. Claim Your Media. Kamand 6.2.36 is an open-source Windows media downloader with dedicated sections for 21 popular platforms, reach to more than 1,700 sites, and a real download queue. It is a media downloader, not a VPN, and no separate VPN is needed for its own downloads.
+Read: https://mhkaman.com/en/articles/kamand-a-windows-media-downloader-that-needs-no-separate-vpn/
+
+📝 Why Persian and Arabic text breaks in PDFs — and how to shape it correctly in Python
+Disconnected letters and reversed sentences: why Persian and Arabic PDFs break in Python, and the HarfBuzz shaping pipeline that fixes them.
+Read: https://mhkaman.com/en/articles/why-persian-and-arabic-text-breaks-in-pdf/
+
  Building a Persian-first desktop translator for PDF and EPUB books — chunking, rolling context, and a per-book structure template
 Translating a 300-page book in a chat window fails in predictable ways: the model summarizes instead of translating, terminology drifts between chapters, running headers become translated garbage, and one crash loses an hour of work. This is a Windows desktop app that fixes each of those with local, readable code — paragraph-aware chunking, a rolling context tail, per-book structure templates, a DPAPI-encrypted key, and a job store that saves every finished page.
 Read: https://mhkaman.com/en/articles/building-a-persian-first-desktop-translator-for-pdf-and-epub-books/
 
- Shipping a counseling bot on Bale: GHQ-28 screening, self-learning matching and 12 conversation states
-How a messenger bot can run a full clinical intake end to end — a 12-state conversation handler, the GHQ-28 wellbeing screen, a matching engine that re-weights itself from panel feedback, an availability crawler and a full admin panel inside the chat itself. Built on the Telegram-compatible Bale API.
-Read: https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/
+ Shipping a counseling bot on Telegram: GHQ-28 screening, self-learning matching and 12 conversation states
+How a messenger bot can run a full clinical intake end to end — a 12-state conversation handler, the GHQ-28 wellbeing screen, a matching engine that re-weights itself from panel feedback, an availability crawler and a full admin panel inside the chat itself. Built on the Telegram Bot API.
+Read: https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/
 
  Building an AI counseling widget that matches visitors to the right counselor — without a hosted LLM
 A drop-in Persian RTL chat widget that runs a structured intake, administers the GHQ-28 wellbeing screen, extracts clinical concepts from free text and ranks counselors — with every clinic's own API key, admin panel and intake flow. No hosted model, no per-message cost, nothing leaving the server.
@@ -170,7 +187,7 @@ Encrypted communication, hard authentication and rate-limited networking from sc
 ## Contact
 
 📧 Email: mohammadhasankaman@gmail.com
-✈️ Telegram: mohaka0975
+✈️ Telegram: mohakap
 💼 LinkedIn: https://www.linkedin.com/in/kaman-programmer/
 🐙 GitHub: Mohammad-Hasan-Kaman
 🌐 Website: https://mhkaman.com
@@ -195,14 +212,17 @@ Network Infrastructure & Troubleshooting
 
 ## Professional Projects
 
-Kaman AI Translator — Whole-Book PDF & EPUB Translation — 2024 — 2026 — Freelance
-Commercial Python desktop application that translates academic and technical PDF/EPUB books into fluent Persian and back into English. Smart paragraph-level chunking with a rolling context tail, a per-book structure template for headings and recurring labels, a QC review loop, per-page job store with pause/resume across restarts, DPAPI-encrypted API keys and 365 offline tests. Windows executable, release v3.2.3.
+Kamand — Open-Source Windows Media Downloader — 2026 — Open Source · v6.2.36
+Electron/Node.js desktop downloader with dedicated in-app sections for 21 popular platforms and reach to more than 1,700 sites: download queue, pause/resume, simultaneous downloads managed automatically by default, or a fixed number from 1 to 6 in Settings, multi-connection direct downloads, history, and quality, audio-only and video-only choices. It bypasses sanctions and filtering by itself for its own downloads, so no separate VPN is needed; it is a media downloader, not a VPN. GPL-3.0.
+
+Kaman AI Translator — Whole-Book PDF & EPUB Translation — 2024 — 2026 — Open Source · v3.6.18
+Trilingual (Persian, English, Arabic) PyQt6 desktop studio that translates complete PDF/EPUB books in twelve directions across Persian, English, Arabic and French — page by page or fully unattended. Per-book structure templates, a QC review loop, pause/resume with every finished page saved immediately, and API keys encrypted with Windows DPAPI. Engines: Google Gemini, Anthropic Claude, or any OpenAI-compatible server. No separate VPN is needed. GPL-3.0.
 
 Agent Stream Doctor — LLM Streaming Diagnostics — 2025 — 2026 — Open Source
 Zero-dependency Python toolkit that diagnoses why an LLM stream returns nothing: reasoning-only responses, missing finish_reason, malformed SSE framing and truncated tool calls. Twelve named checks, a tolerant parser that turns every malformed deviation into a finding instead of an exception, JSON output for CI and a clean library API. Release v0.2.2.
 
-AI Counseling Platform — Widget & Bale Bot — 2024 — Freelance
-Built an AI intake system for a counselling centre: a conversational Persian RTL widget and a Bale messenger bot, both running a 12-state guided interview, the GHQ-28 wellbeing screening, clinical concept extraction and a self-learning consultant-matching engine. Fully local — no hosted LLM, no per-message cost, no visitor data leaving the server. Running in production at kahaai.ir.
+AI Counseling Platform — Widget & Telegram Bot — 2024 — Freelance
+Built an AI intake system for a counselling centre: a conversational Persian RTL widget and a Telegram bot, both running a 12-state guided interview, the GHQ-28 wellbeing screening, clinical concept extraction and a self-learning consultant-matching engine. Fully local — no hosted LLM, no per-message cost, no visitor data leaving the server. Running in production at kahaai.ir.
 
 Educational Website & CMS (Django) — 2023 — 2024 — Client Project
 Django-based CMS platform with secure user authentication, SQLite storage, multi-format media management (video/audio playback) and dynamic categorized content delivery, deployed with nginx and gunicorn on a Linux VPS.
@@ -217,11 +237,13 @@ Modern desktop web browser built with C# and Windows Forms on Edge WebView2 (Chr
 
 📚 Kaman AI Translator — Python, PyQt6, Gemini / OpenAI-compatible APIs, SSE, DPAPI, PDF, EPUB
 
+🎯 Kamand — Electron, Node.js, yt-dlp, aria2, FFmpeg, GPL-3.0
+
 🩺 Agent Stream Doctor — Python, SSE, OpenAI-compatible APIs, CLI, JSON output
 
 🧠 AI Counseling Widget — FastAPI, SQLite, GHQ-28 screening, concept extraction, matching engine, RTL UI
 
-💬 AI Counseling Bot — Python, Bale Messenger API, GHQ-28 screening, matching engine, SQLite
+💬 AI Counseling Bot — Python, Telegram Bot API, GHQ-28 screening, matching engine, SQLite
 
 🗂️ Kaman Portfolio — Django, SQLite, fpdf2, HarfBuzz shaping, nginx, gunicorn
 
@@ -235,7 +257,7 @@ Modern desktop web browser built with C# and Windows Forms on Edge WebView2 (Chr
 
 🕌 Quran Group Bot — Bale Messenger, Cloudflare Workers, KV, JavaScript, Cron
 
-⬇️ YouTube Downloader — Python, CustomTkinter, yt-dlp, RTL UI
+🌊 Wave Rider — JavaScript, HTML5 Canvas, ArvanCloud Edge
 
 🧭 Kaman Web Browser — C#, .NET, WebView2, Chromium
 
@@ -256,7 +278,7 @@ English — Upper-Intermediate
 ## Contact Information
 
 📧 Email: mohammadhasankaman@gmail.com
-✈️ Telegram: mohaka0975
+✈️ Telegram: mohakap
 💼 LinkedIn: kaman-programmer
 🐙 GitHub: Mohammad-Hasan-Kaman
 ✖️ X (Twitter): kaman_hasan0975

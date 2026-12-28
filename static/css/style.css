@@ -337,6 +337,8 @@ html[dir="rtl"] .code-window { transform: perspective(900px) rotateY(6deg) rotat
   height: 180px; text-decoration: none; overflow: hidden;
 }
 .project-card.span-2 .project-cover { height: 240px; }
+.project-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
 .cat-ai, .cat-web, .cat-security, .cat-desktop { background: var(--bg-soft); }
 .live-pill {
   position: absolute; top: 14px; inset-inline-end: 14px;

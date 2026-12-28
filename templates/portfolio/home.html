@@ -23,6 +23,7 @@
         <a href="#projects" class="btn btn-primary">{{ t.hero.cta_projects }}
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
+        <a href="{% url 'portfolio:project_detail' 'kamand' %}" class="btn btn-ghost">{% if LANG == 'fa' %}کمند را ببین{% elif LANG == 'ar' %}اكتشف Kamand{% else %}Explore Kamand{% endif %} →</a>
         <a href="#contact" class="btn btn-ghost">{{ t.hero.cta_contact }}</a>
       </div>
 
@@ -37,7 +38,7 @@
           <span class="stat-label">{{ t.stats.projects }}</span>
         </div>
         <div class="stat">
-          <span class="stat-num" data-count="{{ repo_count }}">0</span>
+          <span class="stat-num" data-count="{{ repo_count|add:1 }}">0</span>
           <span class="stat-label">{{ t.stats.repos }}</span>
         </div>
       </div>
@@ -99,7 +100,7 @@
         <p>{% tf profile 'tagline' %}</p>
         <div class="about-actions">
           <a href="{% url 'portfolio:cv' %}" class="btn btn-primary">{{ t.nav.cv }} →</a>
-          <a href="{% url 'portfolio:cv_download' %}?lang={{ LANG }}" class="btn btn-ghost" download>{{ t.about.download_cv }}</a>
+          <a href="{% url 'portfolio:cv_download' %}" class="btn btn-ghost" download>{{ t.about.download_cv }}</a>
           <a href="{{ profile.github }}" target="_blank" rel="noopener" class="btn btn-ghost">GitHub →</a>
         </div>
 

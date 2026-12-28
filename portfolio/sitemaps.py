@@ -8,6 +8,12 @@ DEFAULT_LANG = settings.LANGUAGE_CODE if settings.LANGUAGE_CODE in LANGS else LA
 SITE_DOMAIN = getattr(settings, 'SITE_DOMAIN', 'mhkaman.com')
 
 
+def _latest_content_date():
+    dates = [d for d in (Project.objects.order_by('-updated_at').values_list('updated_at', flat=True).first(),
+                         Article.objects.order_by('-updated_at').values_list('updated_at', flat=True).first()) if d]
+    return max(dates) if dates else None
+
+
 class _BaseSitemap(Sitemap):
     """One entry per language, with hreflang alternates for every URL.
 
@@ -22,6 +28,9 @@ class _BaseSitemap(Sitemap):
 
     def location(self, obj):
         raise NotImplementedError
+
+    def lastmod(self, obj):
+        return getattr(obj, 'updated_at', None) or getattr(obj, 'created_at', None) or _latest_content_date()
 
     def items(self):
         # each item is (lang, obj-or-None)
@@ -52,7 +61,7 @@ class _BaseSitemap(Sitemap):
             })
             urls.append({
                 'location': f'{protocol}://{domain}/{lang}{path}',
-                'lastmod': getattr(obj, 'updated', None),
+                'lastmod': self.lastmod(obj),
                 'priority': str(self.priority),
                 'changefreq': self.changefreq,
                 'alternates': alternates,
@@ -82,6 +91,9 @@ class ArticleSitemap(_BaseSitemap):
 
 
 class ArticlesIndexSitemap(_BaseSitemap):
+    def lastmod(self, obj):
+        return Article.objects.order_by('-updated_at').values_list('updated_at', flat=True).first() or _latest_content_date()
+
     """The articles index page, in every language."""
 
     priority = 0.7

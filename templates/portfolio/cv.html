@@ -24,7 +24,7 @@
         <p class="about-role accent">{% tf profile 'role' %}</p>
         <p class="about-loc">{{ t.misc.location }} {% tf profile 'location' %} · {{ profile.email }}</p>
         <div class="cv-head-actions">
-          <a href="{% url 'portfolio:cv_download' %}?lang={{ LANG }}" class="btn btn-primary" download>{{ t.cv.download }}</a>
+          <a href="{% url 'portfolio:cv_download' %}" class="btn btn-primary" download>{{ t.cv.download }}</a>
           <a href="{% url 'portfolio:home' %}#contact" class="btn btn-ghost">{{ t.nav.contact }}</a>
         </div>
       </div>
@@ -77,22 +77,6 @@
         </div>
         {% endfor %}
       </div>
-    </div>
-
-    <!-- Projects -->
-    <div class="cv-section glass reveal">
-      <h2>{{ t.cv.projects }}</h2>
-      <ul class="cv-projects">
-        {% for project in projects %}
-        <li>
-          
-          <div>
-            <strong>{% tf project 'title' %}</strong>
-            <span class="cv-proj-tech">{{ project.tech_stack }}</span>
-          </div>
-        </li>
-        {% endfor %}
-      </ul>
     </div>
 
     <!-- Education -->

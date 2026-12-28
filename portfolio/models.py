@@ -91,6 +91,7 @@ class Project(models.Model):
 
     featured = models.BooleanField(default=False, help_text='Featured projects appear larger on the home page')
     order = models.PositiveIntegerField(default=0)
+    updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
         ordering = ['order', '-featured', 'id']
@@ -265,6 +266,7 @@ class Article(models.Model):
     published = models.BooleanField(default=True)
     order = models.PositiveIntegerField(default=0, help_text='Newest first by date; use order to pin items')
     created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
         ordering = ['order', '-created_at']

@@ -12,6 +12,13 @@ from portfolio.sitemaps import sitemaps
 urlpatterns = [
     path('i18n/setlang/', set_language, name='set_language'),
     path('admin/', admin.site.urls),
+    path('releases/latest', RedirectView.as_view(url='https://github.com/Mohammad-Hasan-Kaman/kamand/releases/latest', permanent=True)),
+    path('releases/latest/', RedirectView.as_view(url='https://github.com/Mohammad-Hasan-Kaman/kamand/releases/latest', permanent=True)),
+    path('wr-kv/', RedirectView.as_view(url='/en/projects/wave-rider/', permanent=True)),
+    path('wr-kv', RedirectView.as_view(url='/en/projects/wave-rider/', permanent=True)),
+    path('en/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/', RedirectView.as_view(url='/en/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/', permanent=True)),
+    path('fa/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/', RedirectView.as_view(url='/fa/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/', permanent=True)),
+    path('ar/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/', RedirectView.as_view(url='/ar/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/', permanent=True)),
     path('favicon.ico', RedirectView.as_view(url='/static/img/logo.svg', permanent=False)),
     path('sitemap.xml', sitemap, {'sitemaps': sitemaps}, name='django.contrib.sitemaps.views.sitemap'),
     path('robots.txt', RedirectView.as_view(url='/static/robots.txt', permanent=True)),
